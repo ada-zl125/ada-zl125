@@ -3,8 +3,8 @@
 ## <sub><img src="public/images/duck.gif" width="32" alt="Animated duck" /></sub> About Me
 - 🎓 MSc student at Imperial College London.
 - 🤖 Learning and building with LLMs and AI agents.
-- 🧠 Previously focused on machine learning and deep learning.
-- 💼 Currently interning in London, UK.
+- 🧠 Previously focused on data mining, machine learning & deep learning.
+- 💼 Previously interning in London, UK.
 - 💬 Welcome to ask me anything.
 - 📫 Reach me at [zhengyang.li.pro@outlook.com](mailto:zhengyang.li.pro@outlook.com).
 

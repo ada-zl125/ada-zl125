@@ -3,6 +3,7 @@
 ## <sub><img src="public/images/duck.gif" width="32" alt="Animated duck" /></sub> Who am I?
 
 <table>
+  <tbody>
   <tr>
     <td width="50%" valign="top">
       <h3>🎓 Education</h3>
@@ -10,6 +11,19 @@
         <li>MSc Applied Computational Science and Engineering<br />Imperial College London</li>
         <li>BEng Computer Science<br />Fujian Normal University</li>
       </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💼 Experience</h3>
+      <ul>
+        <li>First full time job loading...</li>
+        <li>Previously an Algorithm Engineer Intern at Vizzy, London.</li>
+      </ul>
+    </td>
+  </tr>
+  </tbody>
+  <tbody>
+  <tr>
+    <td width="50%" valign="top">
       <h3>🏆 Awards</h3>
       <ul>
         <li>National First Prize in CUMCM 2023</li>
@@ -19,11 +33,6 @@
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>💼 Experience</h3>
-      <ul>
-        <li>First full time job loading...</li>
-        <li>Previously an Algorithm Engineer Intern at Vizzy, London.</li>
-      </ul>
       <h3>💬 More bout me</h3>
       <ul>
         <li>🤖 Currently exploring AI Engineering, including LLMs, AI Agents, RAG, and all things AI.</li>
@@ -32,6 +41,7 @@
       </ul>
     </td>
   </tr>
+  </tbody>
 </table>
 
 ---
